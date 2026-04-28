@@ -1,19 +1,6 @@
-# Environment variables (API keys!)
-.env
-.env.local
-.env.*.local
-
-# Vectorstore (binary FAISS files)
-vectorstore/
-
-# PDF data (optional)
-Data/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Virtual environment
-.venv/
-venv/
-.virtualenvs/
+echo ".env" >> .gitignore
+echo "vectorstore/" >> .gitignore
+echo "Data/" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo ".virtualenvs/" >> .gitignore
+echo ".venv/" >> .gitignore
